@@ -1,0 +1,59 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+
+#container{
+	width: 375px;
+	height: 1380px;
+	margin: 0 auto;
+	position: relative;
+	background-image: url("../images/instrucciones.png");
+	background-repeat: no-repeat;
+	background-position: center center;
+
+}
+
+.btn3{
+	position: absolute;
+	top: 77%;
+	left: 40%;
+	background-image: url(../img/flecha.gif);
+	width: 17%;
+	height: 8%;
+	background-size: cover;
+	background-position: center center;
+}
+
+.boton{
+	position: absolute;
+	top: 92%;
+	left: 6%;
+	background-image: url(../images/boton.png);
+	width: 89%;
+	height: 6%;
+	background-repeat: no-repeat;
+	background-position: center center;
+	cursor: pointer;
+}
+
+/*@media screen and (max-width: 375px) {
+
+	#container {
+		width: 375px;
+		height: 1380px;
+	}
+
+}*/
+
+@media screen and (max-width: 575px) {
+
+	#container {
+		background-size: cover;
+		width: 100%;
+		height: 180vh;
+	}
+
+}
