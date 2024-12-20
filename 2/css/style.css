@@ -5,6 +5,68 @@
 	font-family: sans-serif;
 }
 
+body{
+	width: 375px;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+header{
+	background-color: #006915;
+	align-items: start;
+}
+
+#logo{
+	height: 47px;
+	width: 71px;
+	margin-left: 15px;
+}
+
+#instrucciones{
+	width: 343px;
+	display: flex;
+	flex-direction: column;	
+	justify-content: center;
+}
+
+#instrucciones p{
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 20px;
+	margin: 12px;
+	font-weight: bold;
+}
+
+.comoJugar{
+	color: #006915;
+}
+
+#instrucciones ul{
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 20px;
+	margin: 15px;
+	font-weight: bold;
+	padding: 15px;
+}
+
+#tarjetas{
+	background-color: #006915;
+	color:white;
+	padding-top: 10px;
+	padding-left: 30px;
+	padding-bottom: 10px;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 20px;
+	margin: 5px;
+	font-weight: bold;
+	border-radius: 10%;
+}
+
+#tarjetas p{
+	margin: 2px;
+}
+
 #container{
 	width: 375px;
 	height: 1380px;
@@ -14,6 +76,18 @@
 	background-repeat: no-repeat;
 	background-position: center center;
 
+}
+
+#titulo{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#titulo h2{
+color: #006915;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+margin: 10px;
 }
 
 .btn3{
@@ -27,16 +101,20 @@
 	background-position: center center;
 }
 
-.boton{
-	position: absolute;
-	top: 92.3%;
-	left: 6%;
+a{
+	display: flex;
+	justify-content: center;
+}
+
+a .boton{
+	display: flex;
+	justify-content: center;
 	background-image: url(../images/boton.png);
-	width: 89%;
-	height: 5.6%;
+	width: 343px;
+	height: 43px;
 	background-repeat: no-repeat;
-	background-position: center center;
-	cursor: pointer;
+	margin-top: 15px;
+	margin-bottom: 40px;
 }
 
 /*@media screen and (max-width: 375px) {
