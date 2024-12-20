@@ -4,42 +4,65 @@
 	box-sizing: border-box;
 }
 
-#container{
-	width: 375px;
+body {
+	display: flex;
+	justify-content: center;
 	height: 812px;
-	margin: 0 auto;
-	position: relative;
-	background-image: url("../images/portada.jpg");
-	background-repeat: no-repeat;
-	background-position: center center;
+	width: 375px;
+	margin: 0;
+	flex-direction: column;
+  }
+
+#logo{
+	height: 194px;
+	width: 343px;
+	margin-top: 121px;
+}
+
+#up{
+	background-color: #ffffff;
+	width: 375px;
+	height: 386px;
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+#down{
+	background-image: url(../images/fondoBoton.png);
+	width: 375px;
+	height: 375px;
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
 }
 
 .home_btn{
-	position: absolute;
-	top: 84.5%;
-	left: 6%;
+	display: flex;
+	justify-items: center;
+	align-items: center;
 	background-image: url(../images/boton.png);
-	width: 89%;
-	height: 4%;
+	width: 343px;
+	height: 43px;
 	background-repeat: no-repeat;
 	background-position: center center;
-	cursor: pointer;
+	margin-bottom: 136px;
 }
 
 
 @media screen and (max-width: 375px) {
 
-	#container {
-		width: 375px;
-		height: 812px;
+	body {
+		width: 100%;
+		height: 100%;
 	}
 }
 
 @media screen and (max-width: 580px) {
 
-	#container {
+	body {
 		background-size: cover;
 		width: 100%;
-		height: 110vh;
+		height: 100%;
 	}
 }
