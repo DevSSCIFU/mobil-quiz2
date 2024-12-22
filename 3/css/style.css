@@ -49,11 +49,8 @@ div {
 	left: 26%;
 	background-repeat: no-repeat;
 	background-size: cover;
-	cursor: pointer;
+	cursor: default;
 	z-index: 3;
-/*	transition: all 0.5s ease;
-	opacity: 1; 
-	transition: opacity 6s ease;*/
 	display: none; 
 }
 
@@ -82,7 +79,7 @@ span{
 .area-tarjeta,
 .tarjeta,
 .cara {
-    cursor: pointer;
+    cursor: default;
     width: var(--w);
     min-width: 100px;
     height: var(--h);
@@ -109,7 +106,7 @@ span{
 }
 
 .nuevo-juego {
-    cursor: pointer;
+    cursor: default;
     background: linear-gradient(orange, darkorange);
     padding: 20px;
     border-radius: 50px;
@@ -166,7 +163,7 @@ span{
 	height: 6%;
 	background-repeat: no-repeat;
 	background-position: center center;
-	cursor: pointer;
+	cursor: default;
 	display: block;
 }
 
