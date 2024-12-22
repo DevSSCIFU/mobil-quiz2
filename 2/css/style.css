@@ -36,7 +36,7 @@
 	height: 5.6%;
 	background-repeat: no-repeat;
 	background-position: center center;
-	cursor: pointer;
+	cursor: default;
 }
 
 /*@media screen and (max-width: 375px) {
