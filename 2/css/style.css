@@ -5,55 +5,126 @@
 	font-family: sans-serif;
 }
 
-#container{
-	width: 375px;
-	height: 1380px;
-	margin: 0 auto;
-	position: relative;
-	background-image: url("../images/instrucciones.png");
-	background-repeat: no-repeat;
-	background-position: center center;
-
+body{
+	height: 100vh;
+	flex-direction: column;
+	/*justify-content: center;*/
+	justify-content: space-between;
+	align-items: center;
+	overflow: hidden;
 }
 
-.btn3{
-	position: absolute;
-	top: 77%;
-	left: 40%;
-	background-image: url(../img/flecha.gif);
-	width: 17%;
-	height: 8%;
-	background-size: cover;
-	background-position: center center;
+header{
+	background-color: #006915;
+	align-items: start;
+}
+
+#logo{
+	height: 7%;
+	width: auto;
+	margin-left: 4%;
+}
+
+#instrucciones{
+	width: 100%;
+	display: flex;
+	flex-direction: column;	
+	justify-content: center;
+	margin-bottom: -1%;
+}
+
+#instrucciones p{
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 0.9em;
+	margin: 0.5% 4%;
+	font-weight: bold;
+	color: gray;
+}
+
+#instrucciones p:nth-child(2){
+	font-size: 1em;
+}
+
+#instrucciones .comoJugar{
+	color: #006915;
+	font-size: 1em;
+	margin-bottom: -1%;
+}
+
+#instrucciones ul{
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 0.9em;
+	margin-left: 8%;
+	font-weight: bold;
+	padding: 2%;
+	color: gray;
+}
+
+#tarjetas{
+	background-color: #006915;
+	color:white;
+	padding: 1% 10% 1%;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	margin: 0 1%;
+	font-weight: bold;
+	border-radius: 6%;
+}
+
+#tarjetas p{
+	margin: 2px;
+}
+
+#titulo{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#titulo h2{
+	color: #006915;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: clamp(1.5em, 2vw, 2em);
 }
 
 .boton{
 	position: absolute;
-	top: 92.3%;
+	top: 90%;
 	left: 6%;
 	background-image: url(../images/boton.png);
 	width: 89%;
-	height: 5.6%;
+	height: 6%;
 	background-repeat: no-repeat;
 	background-position: center center;
 	cursor: default;
+	display: block;
 }
-
-/*@media screen and (max-width: 375px) {
-
-	#container {
-		width: 375px;
-		height: 1380px;
-	}
-
-}*/
 
 @media screen and (max-width: 575px) {
 
-	#container {
-		background-size: cover;
-		width: 100%;
-		height: 190vh;
+	#instrucciones{
+		margin-bottom: 0;
 	}
 
+	#instrucciones p {
+		font-size: 0.9em;
+		margin: 2% 4%;
+	}
+
+	#tarjetas {
+		padding: 2% 10% 5%;
+		font-size: 0.9em;
+	}
+
+	#titulo h2{
+		margin: 5px 0;
+	}
+
+	#instrucciones p:nth-child(2){
+		margin-top: 10px;
+	}
+	#instrucciones .comoJugar{
+		color: #006915;
+		font-size: 1em;
+		margin-bottom: 0;
+	}
 }
