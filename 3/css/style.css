@@ -1,6 +1,6 @@
 :root {
     --w: calc(180vw / 6);
-    --h: calc(50.5vh / 4);
+    --h: calc(80.5vh / 4);
 }
 
 *{
@@ -11,19 +11,34 @@
 	transition: all 2s;
 }
 
+body{
+	overflow: hidden;
+}
+
 #container{
-	width: 375px;
-	height: 812px;
-	margin: 0 auto;
-	position: relative;
-	background-image: url("../images/memorama.png");
-	background-repeat: no-repeat;
-	background-position: center center;
-	text-align: center;
+	background-color: #006915;
+	height: 100vh;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;	
+	width: 100vw;
+}
+
+#logo{
+	height: 7%;
+	width: auto;
+	margin-left: 4%;
+}
+
+#titulo{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
 }
 
 #tablero{
-	margin-top: 36.2%;
+	margin-top: 3.2%;
 }
 
 div {
@@ -32,10 +47,10 @@ div {
 
 .background_card{
 	position: absolute;
-	top: 16%;
+	top: 12%;
 	left: 0;
 	width: 100%;
-	height: 63%;
+	height: 100vh;
 	background: #006915;
 	z-index: 0;
 }
@@ -43,8 +58,8 @@ div {
 .background_card2{
 	position: absolute;
 	background-image: url(../images/cards.png);
-	width: 47%;
-	height: 21%;
+	width: 30%;
+	height: 41%;
 	top: 67%;
 	left: 50%;
 	transform: translate(-50%, -50%);
@@ -57,8 +72,11 @@ div {
 }
 
 .icon_play1{
-	width: 30%;
-	height: 30%;
+	position: absolute;
+	width: 13%;
+	top: 0;
+	left: 50%;
+	transform: translate(-50%, -50%);
 	margin-top: 60%;
 	opacity: .6;
 }
@@ -92,6 +110,7 @@ p{
     margin: 0 1.4px;
 	z-index: 1;
 } 
+
 .tarjeta {
 	position: relative;
 	transform-style: preserve-3d;
@@ -131,6 +150,7 @@ p{
         transform: rotateY(0deg);
     }
 }
+
 .card_back{
 	position: absolute;
 	top: 87%;
@@ -145,24 +165,13 @@ p{
 	display: none;
 }
 
-.boton3{
-	position: absolute;
-	top: 77%;
-	left: 40%;
-	background-image: url(../images/flecha.gif);
-	width: 17%;
-	height: 8%;
-	background-size: cover;
-	background-position: center center;
-}
-
 .boton2{
 	display: none;
 }
 
 .boton{
 	position: absolute;
-	top: 88.2%;
+	top: 90%;
 	left: 6%;
 	background-image: url(../images/boton.png);
 	width: 89%;
@@ -171,14 +180,7 @@ p{
 	background-position: center center;
 	cursor: default;
 	display: block;
-}
-
-@media screen and (max-width: 375px) {
-
-	#container {
-		width: 375px;
-		height: 812px;
-	}
+	z-index: 1;
 }
 
 @media screen and (max-width: 575px) {
@@ -191,16 +193,26 @@ p{
 	#container {
 		background-size: cover;
 		width: 100%;
-		height: 110vh;
+		height: 100vh;
 	}
 
 	#tablero{
-		margin-top: 38%;
+		margin-top: 10%;
 	}
 
 	.cara img{
 		width: 104%;
 		height: 90%;
 		margin-top: 5%;
+	}
+
+	.background_card2{
+		width: 47%;
+		height: 21%;
+	}
+
+	.icon_play1{
+		top: 10%;
+		width: 22%;
 	}
 }
